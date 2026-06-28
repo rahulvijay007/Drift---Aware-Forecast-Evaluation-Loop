@@ -1,0 +1,59 @@
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+
+# Data (raw, processed — keep baselines versioned)
+data/raw/
+data/interim/
+data/processed/
+
+# MLflow artifacts
+mlruns/
+mlartifacts/
+mlruns.db
+
+# Notebooks checkpoints
+.ipynb_checkpoints/
+
+# Environment
+.env
+*.env
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Test / coverage
+.pytest_cache/
+htmlcov/
+.coverage
+coverage.xml
+
+# Logs
+logs/
+*.log
+
+# Model checkpoints (large artifacts go to MLflow)
+*.pt
+*.pth
+*.pkl
+*.joblib
